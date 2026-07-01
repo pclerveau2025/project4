@@ -1,0 +1,34 @@
+[
+    {
+        "content_id": "9813c945-8f0d-4b9b-ac6d-b646a5128871",
+        "creator_id": "pat",
+        "timestamp": "2026-07-01T01:40:00.712477",
+        "llm_score": 0.0,
+        "style_score": 0.4,
+        "confidence": 0.2,
+        "label": "This content appears to be human-written with high confidence.",
+        "status": "classified"
+    },
+    {
+        "content_id": "3008db35-1342-4487-ab20-ecede1559a2d",
+        "creator_id": "pat",
+        "timestamp": "2026-07-01T01:40:15.018225",
+        "llm_score": 0.0,
+        "style_score": 0.4,
+        "confidence": 0.2,
+        "label": "This content appears to be human-written with high confidence.",
+        "status": "under_review",
+        "appeal_reasoning": "I wrote this myself."
+    },
+    {
+        "content_id": "f5377c7e-22a9-46d2-a8fe-13d5897b1d8f",
+        "creator_id": "pat",
+        "timestamp": "2026-07-01T02:19:17.191748",
+        "llm_score": 0.45,
+        "style_score": 0.4,
+        "confidence": 0.43,
+        "label": "The system cannot confidently determine whether this content is AI-generated or human-written.",
+        "status": "under_review",
+        "appeal_reasoning": "I wrote this myself."
+    }
+]
