@@ -30,5 +30,36 @@
         "label": "The system cannot confidently determine whether this content is AI-generated or human-written.",
         "status": "under_review",
         "appeal_reasoning": "I wrote this myself."
+    },
+    {
+        "content_id": "90095a4f-3d88-4b2f-8f71-f0b9ae7ee38f",
+        "creator_id": "pat",
+        "timestamp": "2026-07-01T04:34:31.388171",
+        "llm_score": 0.5,
+        "style_score": 0.4,
+        "confidence": 0.45,
+        "label": "The system cannot confidently determine whether this content is AI-generated or human-written.",
+        "status": "classified"
+    },
+    {
+        "content_id": "e6f094a7-5fe7-424a-b415-e1323a8195e9",
+        "creator_id": "pat",
+        "timestamp": "2026-07-01T04:40:03.588789",
+        "llm_score": 0.5,
+        "style_score": 0.4,
+        "confidence": 0.45,
+        "label": "The system cannot confidently determine whether this content is AI-generated or human-written.",
+        "status": "classified"
+    },
+    {
+        "content_id": "4a58202a-ef4a-4bd0-b699-87242379d39a",
+        "creator_id": "test-user-1",
+        "timestamp": "2026-07-04T14:50:35.526281",
+        "llm_score": 0.5,
+        "style_score": 0.44,
+        "confidence": 0.47,
+        "label": "The system cannot confidently determine whether this content is AI-generated or human-written.",
+        "status": "under_review",
+        "appeal_reasoning": "I wrote this myself from personal experience."
     }
 ]

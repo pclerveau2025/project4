@@ -64,8 +64,10 @@ def stylometric_score(text):
 
 
 def get_groq_score(text):
-
     try:
+        if client is None:
+            return 0.5
+
         response = client.chat.completions.create(
             model="llama-3.3-70b-versatile",
             temperature=0,
@@ -73,29 +75,16 @@ def get_groq_score(text):
             messages=[
                 {
                     "role": "system",
-                    "content": "Reply ONLY with a decimal number between 0 and 1. Example: 0.82"
+                    "content": "Reply ONLY with a number between 0 and 1"
                 },
-                {
-                    "role": "user",
-                    "content": text
-                }
+                {"role": "user", "content": text}
             ]
         )
 
-        result = response.choices[0].message.content.strip()
+        return float(response.choices[0].message.content.strip())
 
-        try:
-            score = float(result)
-        except:
-            score = 0.5
-
-        return score
-
-    except Exception as e:
-        print(e)
+    except:
         return 0.5
-
-
 def confidence_score(llm_score, style_score):
     return round((llm_score + style_score) / 2, 2)
 
